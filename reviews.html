@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reviews | Exact Fit Inc</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">Exact Fit <span>Inc</span></a>
+      <a href="tel:18888939228" class="header-phone">Call 1-888-89-EXACT</a>
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <nav class="nav" id="mainNav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="index.html#where-to-buy">Where to Buy</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="index.html#product-updates">Product updates</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content">
+
+  <section class="section">
+    <div class="container">
+      <h1 class="text-center">Customer Reviews</h1>
+      <p class="text-center" style="max-width: 560px; margin: 0 auto 2rem; color: var(--color-text-muted);">
+        See what plumbers and contractors say about Exact Fit couplings. Leave a review and our team will respond.
+      </p>
+
+      <h2>Leave a review</h2>
+      <form class="review-form" id="reviewForm">
+        <label for="reviewName">Your name *</label>
+        <input type="text" id="reviewName" required placeholder="e.g. John Smith">
+        <label for="reviewStars">Rating *</label>
+        <select id="reviewStars" required style="width: 100%; padding: 0.65rem 0.85rem; border: 1px solid var(--color-border); border-radius: var(--radius); margin-bottom: 1rem; font-family: var(--font-sans);">
+          <option value="5">★★★★★ (5 stars)</option>
+          <option value="4">★★★★☆ (4 stars)</option>
+          <option value="3">★★★☆☆ (3 stars)</option>
+          <option value="2">★★☆☆☆ (2 stars)</option>
+          <option value="1">★☆☆☆☆ (1 star)</option>
+        </select>
+        <label for="reviewText">Your review *</label>
+        <textarea id="reviewText" required placeholder="Tell us about your experience with Exact Fit couplings..."></textarea>
+        <button type="submit" class="btn btn--primary">Submit review</button>
+      </form>
+
+      <h2>Reviews</h2>
+      <div class="review-list" id="reviewList">
+        <div class="review-item">
+          <div class="author">Mike T., Contractor</div>
+          <div class="date">Jan 15, 2025</div>
+          <div class="stars">★★★★★</div>
+          <p>Used the 4" coupling on an ABS sewer repair. Went in fast, no leaks. Exactly what we needed.</p>
+          <div class="review-reply">
+            <div class="reply-author">Exact Fit Team (auto)</div>
+            <p>Thank you, Mike! We're glad the 4" coupling worked well for your repair. If you need more or have questions, call us anytime at 1-888-89-EXACT.</p>
+          </div>
+        </div>
+        <div class="review-item">
+          <div class="author">Sarah L.</div>
+          <div class="date">Dec 3, 2024</div>
+          <div class="stars">★★★★★</div>
+          <p>Quick install, held pressure. Will order again when we need more.</p>
+          <div class="review-reply">
+            <div class="reply-author">Exact Fit Team (auto)</div>
+            <p>Thanks, Sarah! We appreciate the feedback. Reach out when you're ready for your next order – we're here to help.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><strong>Exact Fit Inc</strong><br>223 Granada Dr, Suite B, San Luis Obispo, CA 93401</div>
+        <div>
+          <a href="index.html">Home</a><br>
+          <a href="how-it-works.html">How It Works</a><br>
+          <a href="index.html#where-to-buy">Where to Buy</a><br>
+          <a href="gallery.html">Gallery</a><br>
+          <a href="index.html#contact">Contact</a><br>
+          <a href="index.html#product-updates">Product updates</a>
+        </div>
+        <div><a href="tel:18888939228">1-888-89-EXACT</a><br><a href="tel:8052059109">(805) 205-9109</a></div>
+      </div>
+      <div class="footer-bottom">&copy; Exact Fit Inc. <a href="#">Terms of Use</a> &middot; <a href="#">Privacy Policy</a><br><span class="footer-prop65">Prop. 65: This product may contain chemicals known to the State of California to cause cancer, birth defects, or other reproductive harm.</span></div>
+    </div>
+  </footer>
+
+  <!-- Chatbot -->
+  <button type="button" class="chat-toggle" id="chatToggle" aria-label="Open chat">
+    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+  </button>
+  <div class="chat-panel hidden" id="chatPanel" role="dialog" aria-label="FAQ Chat">
+    <div class="chat-header">Exact Fit FAQ · 24/7</div>
+    <div class="chat-messages" id="chatMessages">
+      <div class="chat-msg bot">Hi! I'm your Exact Fit assistant. Ask me anything about our product, installation, pricing, or ordering. What would you like to know?</div>
+    </div>
+    <div class="chat-quick" id="chatQuick">
+      <button type="button" data-msg="What is Exact Fit used for?">What is it for?</button>
+      <button type="button" data-msg="What sizes do you have?">Sizes</button>
+      <button type="button" data-msg="How do I install it?">Installation</button>
+      <button type="button" data-msg="How can I order?">How to order</button>
+    </div>
+    <div class="chat-input-row">
+      <input type="text" id="chatInput" placeholder="Type your question..." aria-label="Your message">
+      <button type="button" id="chatSend">Send</button>
+    </div>
+  </div>
+
+  <script src="js/nav.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/reviews.js"></script>
+</body>
+</html>
